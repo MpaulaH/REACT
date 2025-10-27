@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="Usuario/Usuario.webp" alt="Foto de [Tu Nombre]">
+        <h1>Maria Paula Herrera Rivas</h1>
+        <p>Tecnóloga en Analisis y Desarrollo de Software</p>
+        <p>📍 Medellín, Colombia | 📧 mariapaulaherrerarivas@gmail.com | ☎️ 3170485914</p>
+
+        <button id="btnArriba" class="boton" style="display:none;">⬆️ Arriba</button>
+        <button class="boton" onclick="activarModoOscuro()">🌗 Modo Oscuro</button>
+    </header>
+
+    <main>
+        <section id="perfil">
+            <h2>Perfil Profesional</h2>
+            <p>
+                Tecnóloga en Análisis y Desarrollo de Software con sólidos conocimientos en programación, bases de datos
+                y desarrollo web. Me caracterizo por mi capacidad para resolver problemas de manera eficiente, adaptarme
+                a nuevas tecnologías y trabajar en equipo para cumplir los objetivos del proyecto. Busco seguir
+                creciendo en el área del desarrollo de software, aportando soluciones innovadoras y de calidad.
+            </p>
+        </section>
+
+        <section id="educacion">
+            <h2>Educación</h2>
+            <ul>
+                <li><strong>Bachiller Tecnico en Ciencias Economicas y Contables</strong> – Institución educativa El
+                    Rosario de Bello (2021)</li>
+                <li><strong>Tecnica en Auxiliar de Veterinaria</strong> – Politecnico Ciandco (2025)</li>
+            </ul>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>💻 Programación en Java, Python y JavaScript</li>
+                <li>🌐 Desarrollo web con HTML, CSS y React</li>
+                <li>🗄️ Manejo de bases de datos MySQL y PostgreSQL</li>
+                <li>⚙️ Uso de Git y GitHub para control de versiones</li>
+                <li>🧠 Conocimientos en programación orientada a objetos (POO)</li>
+                <li>📚 Metodologías ágiles (Scrum, Kanban)</li>
+                <li>🤝 Trabajo en equipo y comunicación efectiva</li>
+                <li>🔍 Pensamiento lógico y analítico</li>
+                <li>🚀 Aprendizaje rápido y autónomo</li>
+                <li>🕒 Responsabilidad, organización y gestión del tiempo</li>
+            </ul>
+        </section>
+
+        </ul>
+        </section>
+
+        <section id="referencias">
+            <h2>Referencias</h2>
+            <p>Disponibles a solicitud.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="año"></span> Maria Paula Herrera Rivas | Todos los derechos reservados</p>
+    </footer>
+
+    <script>
+        // Activar modo oscuro
+        function activarModoOscuro() {
+            document.body.classList.toggle("dark-mode");
+        }
+
+        // Mostrar el año actual automáticamente
+        document.getElementById("año").textContent = new Date().getFullYear();
+
+        // Botón para subir al inicio
+        window.onscroll = function () {
+            const btn = document.getElementById("btnArriba");
+            btn.style.display = (window.scrollY > 300) ? "block" : "none";
+        };
+
+        document.getElementById("btnArriba").onclick = function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+    </script>
+
+</body>
+
+</html>
